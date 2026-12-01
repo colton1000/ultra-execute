@@ -1,0 +1,7 @@
+[package]
+name = "ultra-execute"
+version = "0.1.0"
+edition = "2024"
+description = "Search local files and launch selected Windows executables"
+
+[dependencies]
